@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>For Shihab Sany ♡</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:wght@500;700&family=Poppins:wght@300;400;500&display=swap');
+
+*{box-sizing:border-box}
+body{margin:0;background:#170d20;color:white;font-family:Poppins,sans-serif;overflow:hidden}
+.page{display:none;min-height:100vh;width:100%;padding:55px 20px 45px;align-items:center;justify-content:center;flex-direction:column;text-align:center;position:relative;overflow:hidden}
+.page.active{display:flex;animation:fade .8s ease}
+@keyframes fade{from{opacity:0;transform:scale(1.03)}to{opacity:1;transform:scale(1)}}
+h1,h2{font-family:'Playfair Display',serif}
+.script{font-family:'Great Vibes',cursive}
+p{font-size:13px;line-height:2;letter-spacing:.5px}
+.hint{font-size:10px;letter-spacing:4px;opacity:.8}
+.next{padding:13px 27px;border:1px solid #ffe0b6;border-radius:40px;background:linear-gradient(135deg,#ffe3cf,#d99a9b);color:#54273c;font-weight:600;margin-top:25px;cursor:pointer}
+.back{position:absolute;top:15px;left:15px;padding:8px 15px;border-radius:20px;background:#ffffff20;color:white;border:1px solid #ffffff55;cursor:pointer}
+.decor{position:absolute;font-size:30px;animation:float 4s infinite ease-in-out;pointer-events:none}
+@keyframes float{50%{transform:translateY(-15px) rotate(8deg)}}
+@keyframes beat{50%{transform:scale(1.25)}}
+
+/* 1 */
+#p1{background:radial-gradient(ellipse at bottom,#a64b65,#451c38 60%,#140b1c)}
+.moon{position:absolute;right:12%;top:10%;width:55px;height:55px;background:#ffe5b7;border-radius:50%;box-shadow:0 0 45px #ffe5b7}
+.doorframe{width:245px;height:325px;margin:25px auto;padding:10px;border:6px double #e9c18a;border-radius:130px 130px 5px 5px;background:#28101e;box-shadow:0 0 40px #edbd7855;cursor:pointer}
+.door{width:100%;height:100%;position:relative;border:3px solid #c28b5b;border-radius:120px 120px 3px 3px;background:repeating-linear-gradient(90deg,#512530 0 12px,#703c42 13px 25px);transition:transform 1.1s}
+.door:after{content:"✦";position:absolute;right:18px;top:48%;font-size:28px;color:#ffe3a9}
+.door.open{transform:rotateY(-105deg);transform-origin:left}
+
+/* 2 */
+#p2{background:radial-gradient(ellipse at bottom,#9c5578,#283653 65%,#11182d)}
+#p2:before{content:"";position:absolute;inset:0;background-image:radial-gradient(#fff 1px,transparent 1px);background-size:35px 35px;opacity:.5;pointer-events:none}
+.glass{z-index:1;padding:35px 20px;width:min(470px,95%);background:#ffffff13;border:1px solid #f6d8c088;border-radius:25px;backdrop-filter:blur(7px)}
+.gardenTitle{font-size:clamp(42px,10vw,65px);color:#ffe3ed}
+
+/* 3 */
+#p3{background:radial-gradient(circle,#a34b69,#481a42 65%,#190c22)}
+.gift{width:180px;height:135px;position:relative;margin:45px auto;cursor:pointer}
+.giftbody{position:absolute;bottom:0;width:180px;height:105px;background:linear-gradient(120deg,#c53b64,#791a46);border:2px solid #f6d49c}
+.giftbody:after{content:"";position:absolute;left:75px;width:25px;height:100%;background:#f6d49c}
+.lid{position:absolute;top:15px;left:-8px;width:196px;height:35px;background:#e9a5ae;border:2px solid #ffe0a5;z-index:2;transition:1s}
+.lid:after{content:"🎀";position:absolute;left:75px;top:-33px;font-size:35px}
+.gift.open .lid{transform:translateY(-90px) rotate(-15deg)}
+.giftheart{position:absolute;top:40px;left:72px;font-size:40px;opacity:0;transition:1s}
+.gift.open .giftheart{opacity:1;transform:translateY(-45px)}
+
+/* 4 */
+#p4{background:radial-gradient(circle,#a94f6b,#471a37 70%)}
+.frame{width:min(470px,94%);padding:35px 15px;border:2px solid #f1d19a;outline:1px solid #f1d19a66;outline-offset:8px;background:#2a102c66}
+.names{font-size:clamp(42px,10vw,65px);color:#ffe4c5}
+.heart{font-size:48px;animation:beat 1.2s infinite}
+
+/* 5 */
+#p5{background:linear-gradient(135deg,#bd7885,#59304e,#29203c)}
+.paper{width:min(470px,94%);padding:30px 22px;background:#fff0d9;color:#714456;border:7px double #c48a79;box-shadow:0 20px 55px #0005}
+.paper h2{font-family:'Great Vibes';font-size:43px;color:#a44765;margin:0 0 15px}
+.paper p{line-height:2.2}
+.sign{font-family:'Great Vibes';font-size:34px;color:#a44765;text-align:right}
+
+/* 6 */
+#p6{background:radial-gradient(circle,#75416c,#25172f 70%)}
+.year{font-size:clamp(90px,23vw,150px);font-weight:bold;background:linear-gradient(#fff6cf,#f2b56b,#dc718b);background-clip:text;color:transparent;filter:drop-shadow(0 0 20px #ffd49c)}
+.fire{position:absolute;font-size:35px;animation:fire 2s infinite alternate;pointer-events:none}
+@keyframes fire{to{transform:scale(1.5);opacity:.5}}
+
+/* 7 */
+#p7{background:radial-gradient(circle,#a42e58,#451331 70%)}
+.bigheart{font-size:120px;color:#ff759d;filter:drop-shadow(0 0 30px #ff5b8b);animation:beat 1.3s infinite}
+.final{font-size:clamp(50px,12vw,80px);color:#ffe1e7}
+</style>
+</head>
+<body>
+
+<section class="page active" id="p1">
+ <div class="moon"></div>
+ <span class="decor" style="top:12%;left:10%">🌹</span>
+ <span class="decor" style="bottom:12%;right:10%">🌹</span>
+ <div class="hint">A LITTLE MAGICAL SURPRISE</div>
+ <h1 style="font-size:35px;color:#ffe5c8">A Secret World</h1>
+ <div class="doorframe" onclick="openDoor()">
+  <div class="door" id="door"></div>
+ </div>
+ <div class="hint">TAP THE DOOR TO OPEN ✨</div>
+</section>
+
+<section class="page" id="p2">
+ <button class="back" onclick="prev()">← Back</button>
+ <span class="decor" style="top:12%;left:8%">🦋</span>
+ <span class="decor" style="bottom:12%;right:8%">🌷</span>
+ <div class="glass">
+  <div style="font-size:65px">🌙</div>
+  <h1 class="script gardenTitle">Welcome, Shihab</h1>
+  <p>Tomar jonno ei chotto shundor prithibi. ♡</p>
+  <div style="font-size:30px">🌹 ✨ 🌹</div>
+ </div>
+ <button class="next" onclick="go(3)">OPEN YOUR GIFT ♡</button>
+</section>
+
+<section class="page" id="p3">
+ <button class="back" onclick="prev()">← Back</button>
+ <div class="hint">A LITTLE GIFT FOR YOU</div>
+ <h1 class="script" style="font-size:55px;color:#ffe3d6">Just for you</h1>
+ <div class="gift" id="gift" onclick="openGift()">
+  <div class="giftbody"></div><div class="lid"></div><div class="giftheart">❤️</div>
+ </div>
+ <p id="giftmsg">Open me, Shihab! 🎀</p>
+ <button class="next" id="giftbtn" style="display:none" onclick="go(4)">SEE THE SURPRISE →</button>
+</section>
+
+<section class="page" id="p4">
+ <button class="back" onclick="prev()">← Back</button>
+ <div class="hint">TWO NAMES, ONE SWEET SURPRISE</div>
+ <div class="frame">
+  <div style="font-size:30px">✧ 🌹 ✧</div>
+  <div class="script names">Shihab Sany</div>
+  <div class="heart">♥</div>
+  <div class="script names">Azrin</div>
+  <div style="font-size:30px;margin-top:15px">🌷 ✧ 🌷</div>
+ </div>
+ <p>My favourite person. ♡</p>
+ <button class="next" onclick="go(5)">OPEN THE LETTER 💌</button>
+</section>
+
+<section class="page" id="p5">
+ <button class="back" onclick="prev()">← Back</button>
+ <div class="hint">A TINY NOTE FOR YOU</div>
+ <div class="paper">
+  <h2>Dear Shihab,</h2>
+  <p>
+   Tomake niye protita moment special. ♡<br>
+   Tomar hashi ta emni shundor thakuk.<br>
+   Shopnogulo shob puron hok.<br>
+   Ar protita din hok happiness-e bhora. ❤️
+  </p>
+  <div class="sign">With love, Azrin</div>
+ </div>
+ <button class="next" onclick="go(6)">LET'S CELEBRATE ✨</button>
+</section>
+
+<section class="page" id="p6">
+ <button class="back" onclick="prev()">← Back</button>
+ <span class="fire" style="top:15%;left:12%">🎆</span>
+ <span class="fire" style="top:20%;right:12%;animation-delay:.5s">✨</span>
+ <span class="fire" style="bottom:20%;left:10%;animation-delay:1s">🎇</span>
+ <span class="fire" style="bottom:17%;right:10%">🌟</span>
+ <div class="hint">A BRAND NEW BEGINNING</div>
+ <div class="year">2027</div>
+ <h1 style="font-size:clamp(25px,6vw,40px);color:#ffe4bd">Happy New Year!</h1>
+ <p>Notun bochor, notun shopno, aro onek shundor moment! ❤️</p>
+ <div style="font-size:38px">🎆 🌹 🎆</div>
+ <button class="next" onclick="go(7)">ONE LAST SURPRISE ♡</button>
+</section>
+
+<section class="page" id="p7">
+ <button class="back" onclick="prev()">← Back</button>
+ <div class="hint">A LITTLE MESSAGE FROM AZRIN</div>
+ <div class="bigheart">♥</div>
+ <div class="script final">Love You</div>
+ <h2 style="letter-spacing:4px;color:#ffe2b5;margin-top:15px">SHIHAB SANY</h2>
+ <p>You're my favourite little happiness. ❤️</p>
+ <div class="script" style="font-size:36px;color:#ffe2d5">Forever with love,</div>
+ <h2 style="letter-spacing:5px;color:#ffe2b5">AZRIN ♡</h2>
+ <div style="font-size:30px;margin-top:15px">🌹 🦋 🌹</div>
+</section>
+
+<script>
+let current = 1;
+
+function showPage(number) {
+  document.querySelectorAll('.page').forEach(function(page) {
+    page.classList.remove('active');
+  });
+
+  const target = document.getElementById('p' + number);
+
+  if (target) {
+    target.classList.add('active');
+    current = number;
+  }
+}
+
+function go(number) {
+  showPage(number);
+}
+
+function prev() {
+  if (current > 1) showPage(current - 1);
+}
+
+function openDoor() {
+  const door = document.getElementById('door');
+  door.classList.add('open');
+
+  setTimeout(function() {
+    showPage(2);
+  }, 1200);
+}
+
+function openGift() {
+  const gift = document.getElementById('gift');
+  gift.classList.add('open');
+
+  document.getElementById('giftmsg').textContent =
+    'A little love, just for you! ❤️';
+
+  document.getElementById('giftbtn').style.display = 'inline-block';
+}
+</script>
+</body>
+</html>
